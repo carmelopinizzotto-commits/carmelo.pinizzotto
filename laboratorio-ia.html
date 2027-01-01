@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laboratorio I.A. | Carmelo Pinizzotto - Antigravity 2.0</title>
+  <meta name="description" content="Laboratorio I.A. di Carmelo Pinizzotto: prompt engineering strutturato, automazione processi aziendali, gestione flotte e dashboard interattiva con scenari simulati prima e dopo l'I.A.">
+  <meta name="author" content="Carmelo Pinizzotto">
+
+  <!-- Open Graph / Meta Social -->
+  <meta property="og:title" content="Laboratorio I.A. | Carmelo Pinizzotto - Antigravity 2.0">
+  <meta property="og:description" content="Come l'Intelligenza Artificiale, guidata da prompt strutturati, semplifica i processi produttivi e la gestione flotte.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="Foto.jpg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="ai-dashboard.css">
+</head>
+<body>
+
+  <!-- Background Animated Glows -->
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+  <div class="bg-glow bg-glow-3"></div>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="nav-brand">
+        <span class="brand-name">Carmelo Pinizzotto</span>
+        <span class="brand-badge">Antigravity 2.0</span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Navigazione principale">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Chi Sono</a></li>
+          <li><a href="percorso.html" class="nav-link">Percorso</a></li>
+          <li><a href="creativita.html" class="nav-link">Creatività &amp; Video</a></li>
+          <li><a href="laboratorio-ia.html" class="nav-link active" aria-current="page">Laboratorio I.A.</a></li>
+          <li><a href="certificazioni.html" class="nav-link">Certificazioni</a></li>
+          <li><a href="contatti.html" class="nav-link nav-cta-mobile">Contattami</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="contatti.html" class="btn btn-primary btn-sm nav-cta-desktop">
+          <span>Parliamo</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Apri menu di navigazione" aria-expanded="false" aria-controls="nav-menu">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- SUBPAGE HERO / AI LAB INTRO -->
+    <section class="section ai-lab-hero" aria-labelledby="ai-lab-heading">
+      <div class="container">
+        <div class="subpage-header text-center" data-reveal>
+          <nav class="subpage-breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+            <span aria-current="page">Laboratorio I.A.</span>
+          </nav>
+          <span class="section-badge ai-badge"><i class="fa-solid fa-bolt" aria-hidden="true"></i> IL PRESENTE &amp; IL FUTURO</span>
+          <h1 class="section-title ai-lab-title" id="ai-lab-heading">
+            Laboratorio I.A.: <span class="gradient-text-ai">Studio, Automazione &amp; Sviluppo</span>
+          </h1>
+          <p class="section-subtitle">
+            L'Intelligenza Artificiale è il moltiplicatore d'impatto: unisco la mia esperienza nei flussi aziendali alla sperimentazione quotidiana sui modelli generativi e agentici.
+          </p>
+          <div class="ai-lab-hero-actions">
+            <a href="#ai-dashboard" class="btn btn-primary">
+              <i class="fa-solid fa-sliders" aria-hidden="true"></i>
+              <span>Esplora Dashboard Flotte &amp; Processi</span>
+            </a>
+            <a href="#ai-pillars" class="btn btn-outline">
+              <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+              <span>I 3 Pilastri I.A.</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE AI DASHBOARD & CHARTS -->
+    <section class="section ai-dashboard-section" id="ai-dashboard" aria-labelledby="dashboard-title">
+      <div class="container">
+        <div class="section-header text-center" data-reveal>
+          <span class="section-badge"><i class="fa-solid fa-chart-area" aria-hidden="true"></i> SIMULATORE OPERATIVO INTERATTIVO</span>
+          <h2 class="section-title" id="dashboard-title">
+            Dal Flusso Manuale al <span class="gradient-text">Prompt Strutturato I.A.</span>
+          </h2>
+          <p class="section-subtitle">
+            Confronta in tempo reale come cambia la gestione delle flotte e dei processi produttivi passando da un approccio manuale a un prompt generico fino a un prompt operativo strutturato.
+          </p>
+          <div class="sim-disclaimer" role="note">
+            <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+            <span><strong>Nota metodologica:</strong> Scenari simulati ed esemplificativi basati su processi reali di gestione flotte e operations per dimostrare l'impatto della qualità del prompting.</span>
+          </div>
+        </div>
+
+        <div class="dashboard-shell" data-reveal>
+          <!-- Controls Bar -->
+          <div class="dashboard-controls">
+            <div class="control-block">
+              <div class="control-label-row">
+                <span class="control-label"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i> 1. Seleziona Scenario Operativo</span>
+                <span class="control-hint">4 casi d'uso reali</span>
+              </div>
+              <div class="scenario-tabs" id="scenario-tabs" role="tablist" aria-label="Scenari operativi simulati">
+                <button type="button" class="scenario-tab active" role="tab" aria-selected="true" data-scenario="manutenzione-flotta">
+                  <i class="fa-solid fa-wrench" aria-hidden="true"></i>
+                  <span>Manutenzione Flotta</span>
+                </button>
+                <button type="button" class="scenario-tab" role="tab" aria-selected="false" data-scenario="rotte-carburante">
+                  <i class="fa-solid fa-gas-pump" aria-hidden="true"></i>
+                  <span>Rotte &amp; Carburante</span>
+                </button>
+                <button type="button" class="scenario-tab" role="tab" aria-selected="false" data-scenario="sinistri-multe">
+                  <i class="fa-solid fa-file-shield" aria-hidden="true"></i>
+                  <span>Sinistri &amp; Multe</span>
+                </button>
+                <button type="button" class="scenario-tab" role="tab" aria-selected="false" data-scenario="pianificazione-processi">
+                  <i class="fa-solid fa-boxes-stacked" aria-hidden="true"></i>
+                  <span>Processi &amp; Magazzino</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="control-block">
+              <div class="control-label-row">
+                <span class="control-label"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i> 2. Confronto Prima / Dopo (Qualità Prompt)</span>
+                <span class="control-hint">Aggiornamento istantaneo KPI e grafici</span>
+              </div>
+              <div class="mode-pills" id="mode-pills" role="group" aria-label="Modalità di confronto processo e prompt">
+                <button type="button" class="mode-pill" data-mode="manual" aria-pressed="false">
+                  <span class="mode-dot mode-dot-manual" aria-hidden="true"></span>
+                  <span>Prima — Processo Manuale</span>
+                </button>
+                <button type="button" class="mode-pill" data-mode="generic" aria-pressed="false">
+                  <span class="mode-dot mode-dot-generic" aria-hidden="true"></span>
+                  <span>Prompt Generico</span>
+                </button>
+                <button type="button" class="mode-pill active" data-mode="structured" aria-pressed="true">
+                  <span class="mode-dot mode-dot-structured" aria-hidden="true"></span>
+                  <span>Dopo — Prompt Strutturato I.A.</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Scenario Context Summary Banner -->
+          <div class="scenario-summary-bar" id="scenario-summary-bar">
+            <div class="scenario-summary-main">
+              <span class="scenario-category-tag" id="scenario-category-tag">Fleet &amp; Maintenance Ops</span>
+              <h3 class="scenario-active-title" id="scenario-active-title">Manutenzione Flotta &amp; Fermo Mezzi</h3>
+              <p class="scenario-active-desc" id="scenario-active-desc"></p>
+            </div>
+            <div class="scenario-mode-badge" id="scenario-mode-badge">
+              <span class="mode-badge-label">Modalità attiva</span>
+              <span class="mode-badge-value" id="mode-badge-value">Prompt Strutturato I.A.</span>
+            </div>
+          </div>
+
+          <!-- 4 Live KPI Cards -->
+          <div class="kpi-grid" id="kpi-grid" aria-live="polite">
+            <article class="kpi-card" data-kpi-index="0">
+              <div class="kpi-top">
+                <span class="kpi-label" id="kpi-label-0">Tempo Ciclo Processo</span>
+                <span class="kpi-delta" id="kpi-delta-0">-89%</span>
+              </div>
+              <div class="kpi-value" id="kpi-value-0">18 min</div>
+              <div class="kpi-baseline" id="kpi-baseline-0">Baseline manuale: 165 min</div>
+            </article>
+
+            <article class="kpi-card" data-kpi-index="1">
+              <div class="kpi-top">
+                <span class="kpi-label" id="kpi-label-1">Errori / Rilavorazioni</span>
+                <span class="kpi-delta" id="kpi-delta-1">-89%</span>
+              </div>
+              <div class="kpi-value" id="kpi-value-1">1.5%</div>
+              <div class="kpi-baseline" id="kpi-baseline-1">Baseline manuale: 14.0%</div>
+            </article>
+
+            <article class="kpi-card" data-kpi-index="2">
+              <div class="kpi-top">
+                <span class="kpi-label" id="kpi-label-2">Fermo Mezzi Medio</span>
+                <span class="kpi-delta" id="kpi-delta-2">-83%</span>
+              </div>
+              <div class="kpi-value" id="kpi-value-2">1.1 h/sett</div>
+              <div class="kpi-baseline" id="kpi-baseline-2">Baseline manuale: 6.4 h/sett</div>
+            </article>
+
+            <article class="kpi-card kpi-card-accent" data-kpi-index="3">
+              <div class="kpi-top">
+                <span class="kpi-label" id="kpi-label-3">Impatto / Risparmio Stimato</span>
+                <span class="kpi-delta" id="kpi-delta-3">Top Impact</span>
+              </div>
+              <div class="kpi-value" id="kpi-value-3">€ 1.950 / mese</div>
+              <div class="kpi-baseline" id="kpi-baseline-3">Baseline manuale: € 0 / mese</div>
+            </article>
+          </div>
+
+          <!-- 2 Custom Interactive SVG Charts -->
+          <div class="charts-grid">
+            <!-- Chart A: Workflow Phases Breakdown -->
+            <article class="chart-card" aria-labelledby="chart-phases-title">
+              <div class="chart-header">
+                <div>
+                  <h3 class="chart-title" id="chart-phases-title">Scomposizione Tempi per Fase Operativa</h3>
+                  <p class="chart-subtitle" id="chart-phases-subtitle">Minuti per pratica nelle 4 fasi — confronto tra le 3 modalità</p>
+                </div>
+                <span class="chart-total-pill" id="chart-phases-total">Totale attivo: 18 min</span>
+              </div>
+
+              <div class="chart-legend" id="chart-phases-legend">
+                <span class="legend-item"><span class="legend-swatch swatch-manual"></span>Prima (Manuale)</span>
+                <span class="legend-item"><span class="legend-swatch swatch-generic"></span>Prompt Generico</span>
+                <span class="legend-item"><span class="legend-swatch swatch-structured"></span>Prompt Strutturato I.A.</span>
+              </div>
+
+              <div class="chart-stage" id="stage-workflow-phases">
+                <svg id="chart-workflow-phases" class="custom-svg-chart" viewBox="0 0 620 300" role="img" aria-labelledby="chart-phases-title chart-phases-desc">
+                  <desc id="chart-phases-desc">Grafico a barre interattivo dei minuti impiegati nelle quattro fasi operative: Raccolta Dati, Verifica e Incrocio, Priorità e Decisione, Output e Azione.</desc>
+                </svg>
+                <div class="chart-tooltip" id="tooltip-workflow-phases" role="status" aria-live="polite" hidden></div>
+              </div>
+              <p class="chart-interaction-hint"><i class="fa-solid fa-arrow-pointer" aria-hidden="true"></i> Passa il mouse, tocca o usa Tab + Invio sulle barre per ispezionare i dettagli di fase.</p>
+            </article>
+
+            <!-- Chart B: 6-Month Operational Impact Curve -->
+            <article class="chart-card" aria-labelledby="chart-trend-title">
+              <div class="chart-header">
+                <div>
+                  <h3 class="chart-title" id="chart-trend-title">Simulazione Impatto su 6 Mesi</h3>
+                  <p class="chart-subtitle" id="chart-trend-subtitle">Indice di efficienza operativa (%): Prima (Manuale) vs Modalità Attiva</p>
+                </div>
+                <span class="chart-total-pill chart-pill-purple" id="chart-trend-delta">+47 pt efficienza</span>
+              </div>
+
+              <div class="chart-legend" id="chart-trend-legend">
+                <span class="legend-item"><span class="legend-line swatch-baseline-line"></span>Prima (Manuale)</span>
+                <span class="legend-item" id="trend-active-legend-item"><span class="legend-line swatch-active-line"></span><span id="trend-active-legend-label">Prompt Strutturato I.A.</span></span>
+              </div>
+
+              <div class="chart-stage" id="stage-efficiency-trend">
+                <svg id="chart-efficiency-trend" class="custom-svg-chart" viewBox="0 0 620 300" role="img" aria-labelledby="chart-trend-title chart-trend-desc">
+                  <desc id="chart-trend-desc">Grafico lineare interattivo su sei mesi che confronta l'indice di efficienza operativa del processo manuale rispetto alla modalità I.A. selezionata.</desc>
+                </svg>
+                <div class="chart-tooltip" id="tooltip-efficiency-trend" role="status" aria-live="polite" hidden></div>
+              </div>
+              <p class="chart-interaction-hint"><i class="fa-solid fa-arrow-pointer" aria-hidden="true"></i> Ispeziona i nodi da Mese 1 a Mese 6 per visualizzare ore recuperate e costi evitati.</p>
+            </article>
+          </div>
+
+          <!-- Prompt Anatomy & Simulated Operational Output Workbench -->
+          <div class="workbench-grid">
+            <article class="workbench-card workbench-prompt">
+              <div class="workbench-header">
+                <div class="workbench-title-group">
+                  <i class="fa-solid fa-terminal" aria-hidden="true"></i>
+                  <h3>Anatomia del Prompt &amp; Istruzioni</h3>
+                </div>
+                <button type="button" class="btn btn-sm btn-outline copy-prompt-btn" id="copy-prompt-btn">
+                  <i class="fa-regular fa-copy" aria-hidden="true"></i>
+                  <span>Copia Prompt</span>
+                </button>
+              </div>
+              <div class="anatomy-tags" id="anatomy-tags"></div>
+              <pre class="prompt-code-box" id="prompt-text-box" tabindex="0"></pre>
+            </article>
+
+            <article class="workbench-card workbench-output">
+              <div class="workbench-header">
+                <div class="workbench-title-group">
+                  <i class="fa-solid fa-table-list" aria-hidden="true"></i>
+                  <h3>Output Operativo Simulato</h3>
+                </div>
+                <span class="output-quality-pill" id="output-quality-pill">Strutturato &amp; Azionabile</span>
+              </div>
+              <p class="output-summary-text" id="output-summary-text"></p>
+              <div class="output-render-box" id="output-render-box"></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 EXISTING AI PILLARS (PRESERVED) -->
+    <section class="section ai-section" id="ai-pillars" aria-labelledby="pillars-title">
+      <div class="container">
+        <div class="section-header text-center" data-reveal>
+          <span class="section-badge ai-badge"><i class="fa-solid fa-microchip" aria-hidden="true"></i> METODO &amp; PILASTRI</span>
+          <h2 class="section-title" id="pillars-title">I 3 Pilastri del <span class="gradient-text-ai">Laboratorio I.A.</span></h2>
+          <p class="section-subtitle">
+            Dalla creazione di micro-gestionali su misura al prompt engineering deterministico fino alla produzione multimediale di nuova generazione.
+          </p>
+        </div>
+
+        <div class="ai-pillars-grid">
+          <!-- Pillar 1: Gestionali & App -->
+          <div class="ai-card" data-reveal style="--reveal-delay: 0ms;">
+            <div class="ai-card-glow"></div>
+            <div class="ai-card-header">
+              <div class="ai-icon-circle"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></div>
+              <span class="pillar-number">01</span>
+            </div>
+            <h3 class="ai-card-title">Creazione di Gestionali &amp; Automazioni</h3>
+            <p class="ai-card-desc">
+              Sviluppo di applicativi snelli, micro-gestionali e script automatizzati per eliminare i colli di bottiglia e il lavoro manuale ripetitivo.
+            </p>
+            <div class="ai-tech-stack">
+              <span class="tech-tag"><i class="fa-brands fa-python" aria-hidden="true"></i> Python</span>
+              <span class="tech-tag"><i class="fa-solid fa-cubes" aria-hidden="true"></i> Piattaforme No-Code</span>
+              <span class="tech-tag"><i class="fa-solid fa-file-excel" aria-hidden="true"></i> VBA &amp; Office Scripts</span>
+              <span class="tech-tag"><i class="fa-solid fa-gears" aria-hidden="true"></i> Workflow Automation</span>
+            </div>
+            <div class="ai-card-impact">
+              <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+              <span><strong>Risultato:</strong> Soluzioni agili cucite su misura sui reali flussi di lavoro operativi.</span>
+            </div>
+          </div>
+
+          <!-- Pillar 2: Prompt Engineering Avanzato -->
+          <div class="ai-card" data-reveal style="--reveal-delay: 80ms;">
+            <div class="ai-card-glow"></div>
+            <div class="ai-card-header">
+              <div class="ai-icon-circle"><i class="fa-solid fa-network-wired" aria-hidden="true"></i></div>
+              <span class="pillar-number">02</span>
+            </div>
+            <h3 class="ai-card-title">Prompt Engineering Avanzato &amp; Agenti I.A.</h3>
+            <p class="ai-card-desc">
+              Studio e applicazione di tecniche strutturate per guidare i Large Language Models (LLM) con precisione chirurgica e affidabilità nei risultati.
+            </p>
+            <div class="ai-tech-stack">
+              <span class="tech-tag"><i class="fa-solid fa-code-branch" aria-hidden="true"></i> Chain-of-Thought</span>
+              <span class="tech-tag"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i> Agenti Autonomi</span>
+              <span class="tech-tag"><i class="fa-solid fa-terminal" aria-hidden="true"></i> System Prompting</span>
+              <span class="tech-tag"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Structured Outputs</span>
+            </div>
+            <div class="ai-card-impact">
+              <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+              <span><strong>Risultato:</strong> Interazioni efficienti che trasformano prompt generici in processi deterministici.</span>
+            </div>
+          </div>
+
+          <!-- Pillar 3: Generazione Video con I.A. -->
+          <div class="ai-card" data-reveal style="--reveal-delay: 160ms;">
+            <div class="ai-card-glow"></div>
+            <div class="ai-card-header">
+              <div class="ai-icon-circle"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i></div>
+              <span class="pillar-number">03</span>
+            </div>
+            <h3 class="ai-card-title">Generazione Video con I.A. &amp; Nuovi Media</h3>
+            <p class="ai-card-desc">
+              Esplorazione attiva delle frontiere multimediali: unione tra la solida grammatica del video editing e gli strumenti generativi all'avanguardia.
+            </p>
+            <div class="ai-tech-stack">
+              <span class="tech-tag"><i class="fa-solid fa-video" aria-hidden="true"></i> Text/Image-to-Video</span>
+              <span class="tech-tag"><i class="fa-solid fa-photo-film" aria-hidden="true"></i> Generative Visuals</span>
+              <span class="tech-tag"><i class="fa-solid fa-scissors" aria-hidden="true"></i> AI + DaVinci Workflow</span>
+              <span class="tech-tag"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i> Rapid Prototyping</span>
+            </div>
+            <div class="ai-card-impact">
+              <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+              <span><strong>Risultato:</strong> Creazione di contenuti multimediali innovativi e riduzione dei tempi di produzione.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="ai-lab-cta-banner" data-reveal>
+          <div class="ai-lab-cta-copy">
+            <h3>Vuoi portare questo approccio nella tua azienda o flotta?</h3>
+            <p>Analizziamo insieme un processo critico e costruiamo un flusso operativo snello con I.A., dati e automazione su misura.</p>
+          </div>
+          <div class="ai-lab-cta-actions">
+            <a href="percorso.html" class="btn btn-outline">
+              <i class="fa-solid fa-route" aria-hidden="true"></i>
+              <span>Vedi Percorso Operations</span>
+            </a>
+            <a href="contatti.html" class="btn btn-primary">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+              <span>Richiedi un Confronto</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <span class="footer-logo">Carmelo Pinizzotto</span>
+        <span class="footer-tagline">Antigravity 2.0 — Metodo Operativo, I.A. &amp; Visione Visiva</span>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Chi Sono</a>
+        <a href="percorso.html">Percorso</a>
+        <a href="creativita.html">Creatività</a>
+        <a href="laboratorio-ia.html" aria-current="page">Laboratorio I.A.</a>
+        <a href="certificazioni.html">Certificazioni</a>
+        <a href="contatti.html">Contatti</a>
+      </div>
+      <div class="footer-copy">
+        <p>© 2026 Carmelo Pinizzotto. Tutti i diritti riservati.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification Container -->
+  <div id="toast" class="toast" role="status" aria-live="polite">
+    <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+    <span id="toast-message">Copiato negli appunti!</span>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="ai-dashboard.js"></script>
+</body>
+</html>
